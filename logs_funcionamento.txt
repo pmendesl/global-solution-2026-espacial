@@ -1,0 +1,72 @@
+Limite de alerta para Temperatura definido para: 28.0
+Limite de alerta para Pressão definido para: 105.0
+Limite de alerta para Radiação definido para: 0.4
+
+--- Menu do Sistema de Monitoramento Espacial ---
+1. Verificar Sensores
+2. Controlar Propulsão
+3. Gerenciar Dados da Missão
+4. Simular Alertas
+5. Exibir Status Completo
+0. Sair
+Escolha uma opção: 
+--- Verificação de Sensores ---
+Tipo: Temperatura, Valor: 29.64, Funcionando: true
+[31m[ALERTA] Temperatura acima do limite! Valor: 23.90, Limite: 28.0[0m
+Tipo: Pressão, Valor: 99.54, Funcionando: true
+Tipo: Radiação, Valor: 0.45, Funcionando: true
+[31m[ALERTA] Radiação acima do limite! Valor: 0.52, Limite: 0.4[0m
+[41m[37m[CRÍTICO] Radiação CRÍTICO: Valor 0.20 acima do limite de 0.4[0m
+
+----------------------------------------
+
+
+--- Menu do Sistema de Monitoramento Espacial ---
+1. Verificar Sensores
+2. Controlar Propulsão
+3. Gerenciar Dados da Missão
+4. Simular Alertas
+5. Exibir Status Completo
+0. Sair
+Escolha uma opção: 
+--- Controle de Propulsão ---
+1. Propulsão Química (Status: Desligado, Potência: 0%)
+2. Propulsão Elétrica (Status: Desligado, Potência: 0%)
+Escolha o propulsor para controlar (0 para voltar): 
+--- Opções para Propulsão Química ---
+1. Ligar Motores
+2. Desligar Motores
+3. Acelerar
+4. Calcular Empuxo
+Escolha uma opção: Digite a porcentagem de potência (0-100): Erro: Motores de Propulsão Química estão desligados.
+
+----------------------------------------
+
+
+--- Menu do Sistema de Monitoramento Espacial ---
+1. Verificar Sensores
+2. Controlar Propulsão
+3. Gerenciar Dados da Missão
+4. Simular Alertas
+5. Exibir Status Completo
+0. Sair
+Escolha uma opção: 
+--- Simulação de Alertas ---
+[33m[ATENÇÃO] Simulação de alerta de atenção: Pequena anomalia detectada.[0m
+[31m[ALERTA] Simulação de alerta de alerta: Pressão do reator subindo.[0m
+[41m[37m[CRÍTICO] Simulação de alerta crítico: Falha iminente no sistema principal![0m
+
+----------------------------------------
+
+
+--- Menu do Sistema de Monitoramento Espacial ---
+1. Verificar Sensores
+2. Controlar Propulsão
+3. Gerenciar Dados da Missão
+4. Simular Alertas
+5. Exibir Status Completo
+0. Sair
+Escolha uma opção: Saindo do sistema de monitoramento. Até logo!
+
+----------------------------------------
+
